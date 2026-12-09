@@ -1,0 +1,15 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://the-blush-theory-api.onrender.com/api/:path*"
+    },
+    {
+      "source": "/uploads/:path*",
+      "destination": "https://the-blush-theory-api.onrender.com/uploads/:path*"
+    },
+    { "source": "/admin", "destination": "/index.html" },
+    { "source": "/wishlist", "destination": "/index.html" },
+    { "source": "/track", "destination": "/index.html" }
+  ]
+}
