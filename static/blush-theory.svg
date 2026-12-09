@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <title>The Blush Theory emblem</title>
+  <path fill="#f7dce4" d="M80 8C120 8 148 40 148 80s-28 72-68 72S12 120 12 80 40 8 80 8Z"/>
+  <g fill="none" stroke="#792c49" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="2" d="M80 17c34 0 59 28 59 63s-25 63-59 63S21 115 21 80s25-63 59-63Z"/>
+    <path stroke-width="3.5" d="M52 108V53h20c16 0 22 12 8 21 18 2 23 29 0 33H52m0-33h21m22-19h23m-12 0v52m-7 0h14"/>
+    <path stroke-width="1.7" d="M89 33v13m-6.5-6.5h13M43 115l-3 4m82-80-3 4"/>
+  </g>
+</svg>
